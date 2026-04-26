@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - MyNutrify</title>
+    <style>
+        :root {
+            --green: #33C859;
+            --bg: #f9fafb;
+            --card: #ffffff;
+            --text: #1a1a1a;
+            --secondary: #6b7280;
+            --border: #e5e7eb;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            background: var(--card);
+            border-radius: 16px;
+            padding: 3rem 2.5rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+        .logo {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .logo span {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--green);
+        }
+        h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        .updated {
+            color: var(--secondary);
+            font-size: 0.875rem;
+            margin-bottom: 2rem;
+        }
+        h2 {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+            color: var(--green);
+        }
+        p, li {
+            margin-bottom: 0.75rem;
+            color: #374151;
+        }
+        ul {
+            padding-left: 1.5rem;
+        }
+        li {
+            margin-bottom: 0.5rem;
+        }
+        .highlight {
+            background: #f0fdf4;
+            border-left: 3px solid var(--green);
+            padding: 1rem 1.25rem;
+            border-radius: 0 8px 8px 0;
+            margin: 1.5rem 0;
+        }
+        .highlight p {
+            margin-bottom: 0;
+            font-weight: 500;
+        }
+        a {
+            color: var(--green);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .contact {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
+        }
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            color: var(--secondary);
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo"><span>MyNutrify</span></div>
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: April 26, 2026</p>
+
+        <div class="highlight">
+            <p>Your data stays on your device. MyNutrify does not operate any servers that collect or store your personal information.</p>
+        </div>
+
+        <h2>1. Information We Collect</h2>
+        <p>MyNutrify stores the following data locally on your device using Apple's SwiftData framework:</p>
+        <ul>
+            <li><strong>Profile Data:</strong> Gender, age, height, weight, body fat percentage (optional), activity level, and fitness goals.</li>
+            <li><strong>Food Records:</strong> Food names, calorie counts, macronutrient breakdowns (protein, carbohydrates, fat), serving sizes, and timestamps.</li>
+            <li><strong>Exercise Records:</strong> Exercise names, duration, calories burned, and timestamps.</li>
+        </ul>
+        <p>All of this data is stored exclusively on your device and is never transmitted to our servers.</p>
+
+        <h2>2. Camera &amp; Photos</h2>
+        <p>MyNutrify uses your device camera and photo library for AI-powered food recognition:</p>
+        <ul>
+            <li>Camera images are processed in real-time and are <strong>not saved</strong> to your device or transmitted anywhere.</li>
+            <li>Photos selected from your library are used only for food recognition and are <strong>not stored</strong> by the app after processing.</li>
+            <li>If you use the AI Engine (BYOK) feature, selected images are sent to the third-party AI provider you have configured (e.g., OpenRouter) for analysis. We do not control how these third-party services handle your data — please review their respective privacy policies.</li>
+        </ul>
+
+        <h2>3. Apple Health Integration</h2>
+        <p>If you choose to connect MyNutrify with Apple Health:</p>
+        <ul>
+            <li>The app reads body mass and height data from Apple Health to help calculate your nutrition goals.</li>
+            <li>The app writes dietary energy, protein, carbohydrates, fat, and active energy data to Apple Health.</li>
+            <li>Health data access is managed through Apple's HealthKit framework and is subject to Apple's privacy protections. You can revoke access at any time in iOS Settings.</li>
+        </ul>
+
+        <h2>4. API Keys (BYOK)</h2>
+        <p>If you use the AI Engine feature with your own API key:</p>
+        <ul>
+            <li>Your API key is stored securely in the iOS Keychain.</li>
+            <li>The key is used solely to make API requests to the AI provider you have configured.</li>
+            <li>We do not have access to your API key or the requests you make.</li>
+        </ul>
+
+        <h2>5. Data Sharing</h2>
+        <p>We do <strong>not</strong> sell, trade, or otherwise transfer your personal information to third parties. Data may be shared only in the following circumstances:</p>
+        <ul>
+            <li><strong>AI Service Providers:</strong> When you use the AI food recognition feature with a BYOK (Bring Your Own Key) configuration, food images are sent to the AI provider you have chosen for analysis.</li>
+            <li><strong>Apple Health:</strong> When you enable Apple Health sync, data is exchanged with Apple's HealthKit framework on your device.</li>
+        </ul>
+
+        <h2>6. Data Retention &amp; Deletion</h2>
+        <p>Your data remains on your device until you choose to delete it:</p>
+        <ul>
+            <li>Use the <strong>"Reset Profile"</strong> function in Settings to clear your profile data and restart setup.</li>
+            <li>Uninstalling the app will remove all locally stored data.</li>
+            <li>You can revoke Apple Health permissions at any time in iOS Settings → Privacy &amp; Security → Health.</li>
+        </ul>
+
+        <h2>7. Children's Privacy</h2>
+        <p>MyNutrify is not intended for use by children under the age of 15. We do not knowingly collect personal information from children under 15.</p>
+
+        <h2>8. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated "Last updated" date. We encourage you to review this policy periodically.</p>
+
+        <h2>9. Contact Us</h2>
+        <div class="contact">
+            <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+            <p><a href="mailto:myedifyhk@gmail.com">myedifyhk@gmail.com</a></p>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 MyNutrify. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
